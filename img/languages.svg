@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="520" height="222" viewBox="0 0 520 222" role="img" aria-labelledby="title description">
   <title id="title">/languages</title>
-  <desc id="description">Python 45.2%, C 10.3%, C++ 8.7%, Lua 8.6%, TypeScript 8.5%, JavaScript 6.7%, Shell 3.2%, Verilog 2.2%, Kotlin 1.4%, Other 5.2%</desc>
+  <desc id="description">Python 45.1%, C 10.4%, C++ 8.9%, Lua 8.5%, TypeScript 8.4%, JavaScript 6.7%, Shell 3.2%, Verilog 2.2%, Kotlin 1.4%, Other 5.2%</desc>
   <style>
     text { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
     .reveal { animation: reveal 800ms ease-out; }
@@ -11,12 +11,12 @@
   <rect x=".5" y=".5" width="519" height="221" rx="8" fill="#222" stroke="#555"/>
   <text x="24" y="34" fill="#639dff" font-size="21" font-weight="650">/languages</text>
   <path d="M24 46H496" stroke="#808080"/>
-  <g clip-path="url(#bar)" class="reveal"><rect x="24.000000" y="61" width="213.515891" height="10" fill="#639dff"/><rect x="237.515891" y="61" width="48.799560" height="10" fill="#a8a8a8"/><rect x="286.315450" y="61" width="41.187272" height="10" fill="#f34b7d"/><rect x="327.502722" y="61" width="40.497602" height="10" fill="#7e85ff"/><rect x="368.000323" y="61" width="39.990068" height="10" fill="#3178c6"/><rect x="407.990391" y="61" width="31.721585" height="10" fill="#f1e05a"/><rect x="439.711977" y="61" width="14.925095" height="10" fill="#adff2f"/><rect x="454.637071" y="61" width="10.287459" height="10" fill="#b2aafb"/><rect x="464.924530" y="61" width="6.490314" height="10" fill="#a97bff"/><rect x="471.414844" y="61" width="24.585156" height="10" fill="#858585"/></g>
-  <circle cx="29" cy="96" r="5" fill="#639dff"/><text x="41" y="101" fill="#fff" font-size="16">Python</text><text x="252" y="101" fill="#ddd" font-size="16" text-anchor="end">45.2%</text>
-  <circle cx="29" cy="121" r="5" fill="#a8a8a8"/><text x="41" y="126" fill="#fff" font-size="16">C</text><text x="252" y="126" fill="#ddd" font-size="16" text-anchor="end">10.3%</text>
-  <circle cx="29" cy="146" r="5" fill="#f34b7d"/><text x="41" y="151" fill="#fff" font-size="16">C++</text><text x="252" y="151" fill="#ddd" font-size="16" text-anchor="end">8.7%</text>
-  <circle cx="29" cy="171" r="5" fill="#7e85ff"/><text x="41" y="176" fill="#fff" font-size="16">Lua</text><text x="252" y="176" fill="#ddd" font-size="16" text-anchor="end">8.6%</text>
-  <circle cx="29" cy="196" r="5" fill="#3178c6"/><text x="41" y="201" fill="#fff" font-size="16">TypeScript</text><text x="252" y="201" fill="#ddd" font-size="16" text-anchor="end">8.5%</text>
+  <g clip-path="url(#bar)" class="reveal"><rect x="24.000000" y="61" width="212.689322" height="10" fill="#639dff"/><rect x="236.689322" y="61" width="49.271112" height="10" fill="#a8a8a8"/><rect x="285.960434" y="61" width="41.984105" height="10" fill="#f34b7d"/><rect x="327.944539" y="61" width="40.340826" height="10" fill="#7e85ff"/><rect x="368.285365" y="61" width="39.835257" height="10" fill="#3178c6"/><rect x="408.120622" y="61" width="31.598784" height="10" fill="#f1e05a"/><rect x="439.719406" y="61" width="15.077791" height="10" fill="#adff2f"/><rect x="454.797197" y="61" width="10.247634" height="10" fill="#b2aafb"/><rect x="465.044831" y="61" width="6.465189" height="10" fill="#a97bff"/><rect x="471.510019" y="61" width="24.489981" height="10" fill="#858585"/></g>
+  <circle cx="29" cy="96" r="5" fill="#639dff"/><text x="41" y="101" fill="#fff" font-size="16">Python</text><text x="252" y="101" fill="#ddd" font-size="16" text-anchor="end">45.1%</text>
+  <circle cx="29" cy="121" r="5" fill="#a8a8a8"/><text x="41" y="126" fill="#fff" font-size="16">C</text><text x="252" y="126" fill="#ddd" font-size="16" text-anchor="end">10.4%</text>
+  <circle cx="29" cy="146" r="5" fill="#f34b7d"/><text x="41" y="151" fill="#fff" font-size="16">C++</text><text x="252" y="151" fill="#ddd" font-size="16" text-anchor="end">8.9%</text>
+  <circle cx="29" cy="171" r="5" fill="#7e85ff"/><text x="41" y="176" fill="#fff" font-size="16">Lua</text><text x="252" y="176" fill="#ddd" font-size="16" text-anchor="end">8.5%</text>
+  <circle cx="29" cy="196" r="5" fill="#3178c6"/><text x="41" y="201" fill="#fff" font-size="16">TypeScript</text><text x="252" y="201" fill="#ddd" font-size="16" text-anchor="end">8.4%</text>
   <circle cx="273" cy="96" r="5" fill="#f1e05a"/><text x="285" y="101" fill="#fff" font-size="16">JavaScript</text><text x="496" y="101" fill="#ddd" font-size="16" text-anchor="end">6.7%</text>
   <circle cx="273" cy="121" r="5" fill="#adff2f"/><text x="285" y="126" fill="#fff" font-size="16">Shell</text><text x="496" y="126" fill="#ddd" font-size="16" text-anchor="end">3.2%</text>
   <circle cx="273" cy="146" r="5" fill="#b2aafb"/><text x="285" y="151" fill="#fff" font-size="16">Verilog</text><text x="496" y="151" fill="#ddd" font-size="16" text-anchor="end">2.2%</text>
